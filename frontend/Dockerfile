@@ -18,7 +18,7 @@ COPY frontend/ ./frontend/
 RUN npm run build --workspace=frontend
 
 # Production stage
-FROM nginx:1.30.7
+FROM nginx:1.30.9
 
 # Copy built files
 COPY --from=builder /app/frontend/dist /usr/share/nginx/html
